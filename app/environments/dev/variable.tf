@@ -1,0 +1,10 @@
+variable "rgs" {}
+variable "vnets" {}
+variable "subnets" {}
+variable "nics" {}  
+variable "vms" {}
+variable "public_ips" {}
+variable "lbs" {}
+variable "application_gateways" {}
+variable "nat_gateways" {}
+variable "ngs" {}
